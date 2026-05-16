@@ -1,0 +1,95 @@
+/* src/styles/globals.css */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600&family=Lato:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS variables for the design system */
+:root {
+  /* Updated brand colors for better contrast */
+  --color-brand-dark: #5A3E2B; /* Dark brown for brand text */
+  --color-brand-light: #A67C52; /* Light golden brown for dark mode */
+  --color-highlight: #FFD700; /* Gold for highlights */
+  --color-gold: #D4A574;
+  --color-rose-gold: #C9935E;
+  --color-dark-brown: #6B4423;
+  --color-dark-brown-alt: #8B6F47;
+  --color-cream: #F5F1E8;
+  --color-cream-alt: #FBF8F3;
+  --color-text-dark: #3D2817;
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  --font-heading: "Playfair Display", sans-serif;
+  --font-body: "Poppins", "Lato", "Inter", sans-serif;
+
+}
+
+
+
+/* Dark mode overrides */
+.dark {
+  --color-cream: #2A2A2A; /* optional dark background */
+  --color-cream-alt: #1E1E1E;
+  --color-text-dark: #F5F1E8;
+}
+
+/* Apply global font and text color */
+html {
+  font-family: var(--font-body);
+  color: var(--color-text-dark);
+  background-color: var(--color-cream);
+}
+
+/* Utility classes for primary colors */
+.bg-gold { background-color: var(--color-gold); }
+.text-gold { color: var(--color-gold); }
+.border-gold { border-color: var(--color-gold); }
+
+.bg-rose-gold { background-color: var(--color-rose-gold); }
+.text-rose-gold { color: var(--color-rose-gold); }
+.border-rose-gold { border-color: var(--color-rose-gold); }
+
+.bg-dark-brown { background-color: var(--color-dark-brown); }
+.text-dark-brown { color: var(--color-dark-brown); }
+.border-dark-brown { border-color: var(--color-dark-brown); }
+
+.bg-cream { background-color: var(--color-cream); }
+.text-cream { color: var(--color-cream); }
+.border-cream { border-color: var(--color-cream); }
+
+/* Heading styles */
+h1, .h1 { font-family: var(--font-heading); font-size: 56px; }
+h2, .h2 { font-family: var(--font-heading); font-size: 44px; }
+h3, .h3 { font-family: var(--font-heading); font-size: 32px; }
+
+/* Ensure smooth scroll for anchor links */
+html { scroll-behavior: smooth; }
+
+/* Brand-specific styles */
+.brand-name {
+  color: var(--color-brand-dark);
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+.dark .brand-name {
+  color: var(--color-brand-light);
+}
+
+/* Phone number and background adjustments */
+.phone-number {
+  color: var(--color-brand-dark);
+}
+
+.dark .phone-number {
+  color: var(--color-highlight);
+}
+
+/* Add luxurious highlights */
+.highlight {
+  background: linear-gradient(90deg, var(--color-gold), var(--color-highlight));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
